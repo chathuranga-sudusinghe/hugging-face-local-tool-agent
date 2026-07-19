@@ -1,7 +1,23 @@
-.venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
 .env
-.DS_Store
+.env.*
+
+# Editors and operating systems
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local model caches and generated output
 models/
+outputs/
